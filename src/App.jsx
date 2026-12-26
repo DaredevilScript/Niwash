@@ -26,7 +26,7 @@ const profile = {
   name: "Niwash Kumar Mandal",
   // username: '@niwash',
   bio: "Building things for the web ✨\\nDeveloper · Data Analytics · Tech Enthusiast",
-  avatar: "./src/assets/avatar.jpg", // Paste your image URL here, e.g. https://example.com/me.jpg
+  avatar: "/avatar.jpg", // Paste your image URL here, e.g. https://example.com/me.jpg
   email: "niwashkumarmandal852@gmail.com",
 };
 
